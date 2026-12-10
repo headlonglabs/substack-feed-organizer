@@ -46,7 +46,7 @@ English
 
 ## Privacy
 
-- Privacy policy URL: https://github.com/jimlertech/substack-feed-organizer/blob/main/PRIVACY.md
+- Privacy policy URL: https://github.com/headlonglabs/substack-feed-organizer/blob/main/PRIVACY.md
 - Single purpose: organize the Substack Home feed and Subscriptions page by user-defined publisher groups.
 - `storage` permission: saves your groups, assignments, read marks and view settings on your device.
 - Host permission `https://substack.com/*`: the extension runs only on Substack pages, to filter and label the feed, and looks up which publication a writer runs from Substack's public profile endpoint, and loads a shortened Note's full text from Substack when you open it.
@@ -55,8 +55,8 @@ English
 
 ## Support
 
-- Support / homepage URL: https://github.com/jimlertech/substack-feed-organizer
-- Issues: https://github.com/jimlertech/substack-feed-organizer/issues
+- Support / homepage URL: https://github.com/headlonglabs/substack-feed-organizer
+- Issues: https://github.com/headlonglabs/substack-feed-organizer/issues
 
 ## Images
 

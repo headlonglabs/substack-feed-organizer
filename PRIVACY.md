@@ -33,6 +33,6 @@ Uninstalling the extension deletes everything it stored.
 
 ## Contact
 
-Questions or problems: open an issue at https://github.com/jimlertech/substack-feed-organizer/issues.
+Questions or problems: open an issue at https://github.com/headlonglabs/substack-feed-organizer/issues.
 
 Feed Organizer for Substack isn't made by or affiliated with Substack.
